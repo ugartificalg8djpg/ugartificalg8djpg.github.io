@@ -347,7 +347,7 @@ tailwind.config = {
         <svg class="pz-lock h-4 w-4 pz-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="#pz"/></svg>
         Projects
       </h2>
-      <span class="t-meta">8 projects · 3 areas</span>
+      <span class="t-meta">9 projects · 3 areas</span>
     </div>
 
     <div class="mt-3 space-y-3">
@@ -371,11 +371,12 @@ tailwind.config = {
       <section class="border border-line" aria-label="Technical Analysis">
         <div class="grp-head flex items-center justify-between gap-3 border-b border-line px-4 py-4">
           <span class="flex min-w-0 items-center gap-3.5"><span class="grp-icon"><i data-lucide="terminal" class="h-5 w-5 text-accentink"></i></span><span class="min-w-0"><span class="t-group block">Technical Analysis</span><span class="grp-sub mt-1 block truncate">Packet capture, Linux and SQL, hands on</span></span></span>
-          <span class="t-meta shrink-0 border border-line px-2 py-0.5 text-accentink">3 labs</span>
+          <span class="t-meta shrink-0 border border-line px-2 py-0.5 text-accentink">4 labs</span>
         </div>
         <button data-modal="mShark" class="row flex w-full items-center gap-3 px-3 py-2.5 text-left"><span class="t-meta w-5 shrink-0">06</span><span class="min-w-0 flex-1"><span class="t-meta block">Network traffic analysis</span><span class="t-item mt-0.5 block truncate text-ink">Wireshark DNS Outage Investigation</span><span class="mt-1.5 flex flex-wrap gap-1"><span class="chip">DNS</span><span class="chip">UDP/ICMP</span><span class="chip">Packet capture</span></span></span><span class="arrow t-meta shrink-0 text-accentink">&#8599;</span></button>
         <button data-modal="mLinux" class="row flex w-full items-center gap-3 px-3 py-2.5 text-left"><span class="t-meta w-5 shrink-0">07</span><span class="min-w-0 flex-1"><span class="t-meta block">Access control · Linux</span><span class="t-item mt-0.5 block truncate text-ink">File Permissions Audit &amp; Remediation</span><span class="mt-1.5 flex flex-wrap gap-1"><span class="chip">Least privilege</span><span class="chip">chmod</span><span class="chip">Linux</span></span></span><span class="arrow t-meta shrink-0 text-accentink">&#8599;</span></button>
-        <button data-modal="mSql" class="row flex w-full items-center gap-3 px-3 py-2.5 text-left"><span class="t-meta w-5 shrink-0">08</span><span class="min-w-0 flex-1"><span class="t-meta block">Log analysis · SQL</span><span class="t-item mt-0.5 block truncate text-ink">SQL for Security Investigations</span><span class="mt-1.5 flex flex-wrap gap-1"><span class="chip">Joins</span><span class="chip">Login analysis</span><span class="chip">Asset inventory</span></span></span><span class="arrow t-meta shrink-0 text-accentink">&#8599;</span></button>
+        <button data-modal="mCrypto" class="row flex w-full items-center gap-3 px-3 py-2.5 text-left"><span class="t-meta w-5 shrink-0">08</span><span class="min-w-0 flex-1"><span class="t-meta block">Cryptography · Linux</span><span class="t-item mt-0.5 block truncate text-ink">Decrypting an Encrypted Message</span><span class="mt-1.5 flex flex-wrap gap-1"><span class="chip">Caesar cipher</span><span class="chip">AES-256</span><span class="chip">OpenSSL</span></span></span><span class="arrow t-meta shrink-0 text-accentink">&#8599;</span></button>
+        <button data-modal="mSql" class="row flex w-full items-center gap-3 px-3 py-2.5 text-left"><span class="t-meta w-5 shrink-0">09</span><span class="min-w-0 flex-1"><span class="t-meta block">Log analysis · SQL</span><span class="t-item mt-0.5 block truncate text-ink">SQL for Security Investigations</span><span class="mt-1.5 flex flex-wrap gap-1"><span class="chip">Joins</span><span class="chip">Login analysis</span><span class="chip">Asset inventory</span></span></span><span class="arrow t-meta shrink-0 text-accentink">&#8599;</span></button>
       </section>
     </div>
 
@@ -1392,6 +1393,72 @@ chmod g-x  ~/projects/drafts</pre></div>
       <div class="mt-2 space-y-1.5">
         <a href="https://github.com/ugartificalg8djpg/Linux-File-Permissions-Audit" target="_blank" rel="noopener" class="row flex items-center justify-between gap-3 border border-line px-3 py-2 transition-colors hover:border-accent"><span class="flex min-w-0 items-center gap-2.5"><span class="shrink-0 border border-line px-1.5 py-0.5 font-mono text-[9px] tracking-wider text-accentink">REPO</span><span class="t-body truncate">Write-up and commands on GitHub</span></span><span class="t-meta shrink-0 text-accentink">Open &#8599;</span></a>
         <a href="https://github.com/ugartificalg8djpg/Linux-File-Permissions-Audit/blob/main/Linux_File_Permissions_Report.pdf" target="_blank" rel="noopener" class="row flex items-center justify-between gap-3 border border-line px-3 py-2 transition-colors hover:border-accent"><span class="flex min-w-0 items-center gap-2.5"><span class="shrink-0 border border-line px-1.5 py-0.5 font-mono text-[9px] tracking-wider text-accentink">PDF</span><span class="t-body truncate">Step-by-step lab report with screenshots</span></span><span class="t-meta shrink-0 text-accentink">Open &#8599;</span></a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Decrypting an encrypted message -->
+<div id="mCrypto" class="modal fixed inset-0 z-[100] items-end justify-center bg-scrim/65 p-0 backdrop-blur-sm md:items-center md:p-6" role="dialog" aria-modal="true">
+  <div class="modal-panel flex max-h-[90vh] w-full max-w-[min(56rem,94vw)] flex-col border border-line bg-panel">
+    <div class="flex items-start justify-between gap-4 border-b border-line px-6 py-4">
+      <div>
+        <p class="t-label text-accentink">Cryptography &middot; Linux</p>
+        <h3 class="t-sec mt-1 text-ink" style="font-size:1.1rem">Decrypting an Encrypted Message</h3>
+      </div>
+      <button class="modal-close flex h-9 w-9 shrink-0 items-center justify-center border border-line bg-panel text-ink transition-colors hover:border-accent hover:bg-accent hover:text-onaccent" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+      </button>
+    </div>
+
+    <div class="modal-body overflow-y-auto px-6 py-5">
+
+      <p class="t-label">What the task was</p>
+      <p class="t-body mt-1.5">Every file in my home directory had been encrypted, and a note was left saying the data could only be recovered by solving a cipher. The job was to find a hidden clue, break the cipher inside it, and use what it revealed to unlock the file, using only the Linux command line.</p>
+
+      <p class="t-label mt-5">How I solved it</p>
+      <div class="mt-2 grid gap-px border border-line bg-line sm:grid-cols-4">
+        <div class="bg-bg p-3"><p class="t-meta">01 &middot; Explore</p><p class="font-mono text-[12px] mt-1 text-accentink">ls, cat</p><p class="t-body mt-1" style="font-size:12px">Listed the home directory and read the README note</p></div>
+        <div class="bg-bg p-3"><p class="t-meta">02 &middot; Investigate</p><p class="font-mono text-[12px] mt-1 text-accentink">ls -a</p><p class="t-body mt-1" style="font-size:12px">Found the hidden file .leftShift3 in the caesar folder</p></div>
+        <div class="bg-bg p-3"><p class="t-meta">03 &middot; Decode</p><p class="font-mono text-[12px] mt-1 text-accentink">tr</p><p class="t-body mt-1" style="font-size:12px">Shifted every letter back three to break the Caesar cipher</p></div>
+        <div class="bg-bg p-3"><p class="t-meta">04 &middot; Recover</p><p class="font-mono text-[12px] mt-1 text-accentink">openssl</p><p class="t-body mt-1" style="font-size:12px">Decrypted the AES-256 file with the revealed command</p></div>
+      </div>
+
+      <div class="mt-2 border border-line"><div class="flex items-center justify-between border-b border-line bg-bg/60 px-3 py-1.5"><span class="t-label">Find the hidden file</span><button class="copy-btn font-mono text-[10px] uppercase tracking-[.12em] text-accentink hover:text-ink">Copy</button></div><pre class="code-pre overflow-x-auto px-3 py-2.5 font-mono text-[11px] leading-relaxed text-ink">cd caesar
+ls -a
+cat .leftShift3</pre></div>
+      <p class="t-body mt-2">The file name was the key: every letter had been moved three places along the alphabet. I checked it by hand first (<span class="font-mono text-accentink">Lq</span> to In, <span class="font-mono text-accentink">rughu</span> to order) before letting <span class="font-mono text-accentink">tr</span> decode the whole file. <span class="font-mono text-accentink">tr</span> swaps each letter in the first list for the letter in the same position in the second, so d becomes a, e becomes b, and a wraps round to x.</p>
+      <div class="mt-2 border border-line"><div class="flex items-center justify-between border-b border-line bg-bg/60 px-3 py-1.5"><span class="t-label">Break the Caesar cipher</span><button class="copy-btn font-mono text-[10px] uppercase tracking-[.12em] text-accentink hover:text-ink">Copy</button></div><pre class="code-pre overflow-x-auto px-3 py-2.5 font-mono text-[11px] leading-relaxed text-ink">cat .leftShift3 | tr "d-za-cD-ZA-C" "a-zA-Z"</pre></div>
+      <div class="mt-2 border border-line"><div class="flex items-center justify-between border-b border-line bg-bg/60 px-3 py-1.5"><span class="t-label">Decrypt the file with the revealed command</span><button class="copy-btn font-mono text-[10px] uppercase tracking-[.12em] text-accentink hover:text-ink">Copy</button></div><pre class="code-pre overflow-x-auto px-3 py-2.5 font-mono text-[11px] leading-relaxed text-ink">cd ~
+openssl aes-256-cbc -pbkdf2 -a -d -in Q1.encrypted -out Q1.recovered -k ettubrute
+cat Q1.recovered</pre></div>
+
+      <p class="t-label mt-5">Reading the OpenSSL command</p>
+      <div class="mt-2 overflow-x-auto border border-line p-3">
+        <table class="w-full border-collapse text-left">
+          <thead><tr class="border-b border-line"><th class="pb-2 pr-3 t-label">Part</th><th class="pb-2 t-label">What it does</th></tr></thead>
+          <tbody><tr class="border-b border-line/50 last:border-0"><td class="py-2 pr-3 align-top font-mono text-[11px] text-accentink whitespace-nowrap">aes-256-cbc</td><td class="py-2 align-top text-[12px] leading-snug text-body">AES with a 256-bit key in Cipher Block Chaining mode. Symmetric, so the same key locks and unlocks the data.</td></tr><tr class="border-b border-line/50 last:border-0"><td class="py-2 pr-3 align-top font-mono text-[11px] text-accentink whitespace-nowrap">-pbkdf2</td><td class="py-2 align-top text-[12px] leading-snug text-body">Turns the password into a strong key, which makes guessing passwords far slower.</td></tr><tr class="border-b border-line/50 last:border-0"><td class="py-2 pr-3 align-top font-mono text-[11px] text-accentink whitespace-nowrap">-a</td><td class="py-2 align-top text-[12px] leading-snug text-body">The file is stored as Base64 text.</td></tr><tr class="border-b border-line/50 last:border-0"><td class="py-2 pr-3 align-top font-mono text-[11px] text-accentink whitespace-nowrap">-d</td><td class="py-2 align-top text-[12px] leading-snug text-body">Decrypt rather than encrypt.</td></tr><tr class="border-b border-line/50 last:border-0"><td class="py-2 pr-3 align-top font-mono text-[11px] text-accentink whitespace-nowrap">-in / -out</td><td class="py-2 align-top text-[12px] leading-snug text-body">The locked file to read, and the new file to write the recovered data to.</td></tr><tr class="border-b border-line/50 last:border-0"><td class="py-2 pr-3 align-top font-mono text-[11px] text-accentink whitespace-nowrap">-k ettubrute</td><td class="py-2 align-top text-[12px] leading-snug text-body">The password. A nod to Julius Caesar, who gave the cipher its name.</td></tr></tbody>
+        </table>
+      </div>
+
+      <p class="t-label mt-5">What I got wrong, and what it taught me</p>
+      <ul class="mt-2 space-y-2">
+        <li class="t-body flex gap-2"><svg class="pz-bullet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#pz"/></svg><span><span class="text-ink">Ran commands from the wrong folder.</span> Inside caesar, <span class="font-mono text-accentink">ls Q1.encrypted</span> failed because the file lives in the home directory. I now read the prompt (<span class="font-mono text-accentink">~</span> or <span class="font-mono text-accentink">~/caesar</span>) or run <span class="font-mono text-accentink">pwd</span> before touching files.</span></li>
+        <li class="t-body flex gap-2"><svg class="pz-bullet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#pz"/></svg><span><span class="text-ink">Linux is case sensitive.</span> <span class="font-mono text-accentink">cat .leftshift3</span> returned <span class="font-mono">No such file or directory</span>. <span class="font-mono text-accentink">.leftShift3</span> worked. Tab completion takes the guesswork out.</span></li>
+        <li class="t-body flex gap-2"><svg class="pz-bullet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#pz"/></svg><span><span class="text-ink">Commas are not separators.</span> <span class="font-mono text-accentink">ls Q1.encrypted, README.txt</span> looked for a file literally called <span class="font-mono">Q1.encrypted,</span>. File names are separated by spaces only.</span></li>
+        <li class="t-body flex gap-2"><svg class="pz-bullet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#pz"/></svg><span><span class="text-ink">Tried to read a folder.</span> <span class="font-mono text-accentink">cat caesar</span> returned <span class="font-mono">Is a directory</span>. Blue in the <span class="font-mono text-accentink">ls</span> output means a folder, which you enter with <span class="font-mono text-accentink">cd</span>.</span></li>
+      </ul>
+
+      <div class="mt-4 border-l-2 border-accent bg-accent/5 px-3 py-2.5">
+        <p class="t-label text-accentink">Why this sits in a GRC portfolio</p>
+        <p class="t-body mt-1">AES-256 did its job. The weakness was the key: it sat on the same system behind a cipher with only 25 possible shifts, and passing it with <span class="font-mono text-accentink">-k</span> left it in <span class="font-mono">.bash_history</span>. Strong encryption fails when key management is weak, which is exactly what reviews against ISO 27001 control 8.24 and UK GDPR Article 32 look for.</p>
+      </div>
+
+      <p class="t-label mt-5">Project files</p>
+      <div class="mt-2 space-y-1.5">
+        <!--CRYPTO_REPO_LINK-->
+        <a href="Linux/Decrypting-an-Encrypted-Message-Lab-Report.pdf" target="_blank" rel="noopener" class="row flex items-center justify-between gap-3 border border-line px-3 py-2 transition-colors hover:border-accent"><span class="flex min-w-0 items-center gap-2.5"><span class="shrink-0 border border-line px-1.5 py-0.5 font-mono text-[9px] tracking-wider text-accentink">PDF</span><span class="t-body truncate">Step-by-step lab report with screenshots</span></span><span class="t-meta shrink-0 text-accentink">Open &#8599;</span></a>
       </div>
 
     </div>
